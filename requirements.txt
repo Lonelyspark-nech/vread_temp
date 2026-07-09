@@ -1,0 +1,12 @@
+pillow
+pygments
+tqdm
+numpy
+transformers
+accelerate
+sentencepiece
+protobuf
+requests
+openai
+vllm
+gpustat
